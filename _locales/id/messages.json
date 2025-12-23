@@ -1,0 +1,70 @@
+{
+    "extensionName": {
+        "message": "Jadwal Sholat Indonesia",
+        "description": "Nama ekstensi"
+    },
+    "extensionDescription": {
+        "message": "Prayer times for Indonesia using API Muslim Indonesia",
+        "description": "Deskripsi ekstensi"
+    },
+    "popupTitle": {
+        "message": "Jadwal Sholat",
+        "description": "Judul popup"
+    },
+    "locationLabel": {
+        "message": "Lokasi",
+        "description": "Label lokasi"
+    },
+    "refreshButton": {
+        "message": "Refresh",
+        "description": "Tombol refresh"
+    },
+    "nextPrayerLabel": {
+        "message": "Sholat Berikutnya:",
+        "description": "Label sholat berikutnya"
+    },
+    "settingsTitle": {
+        "message": "Pengaturan Jadwal Sholat",
+        "description": "Judul halaman pengaturan"
+    },
+    "notificationsLabel": {
+        "message": "Notifikasi",
+        "description": "Label notifikasi"
+    },
+    "autoRefreshLabel": {
+        "message": "Aktifkan refresh otomatis",
+        "description": "Label refresh otomatis"
+    },
+    "notificationsEnabledLabel": {
+        "message": "Aktifkan notifikasi",
+        "description": "Label aktifkan notifikasi"
+    },
+    "advanceTimeLabel": {
+        "message": "Waktu notifikasi sebelum sholat (menit):",
+        "description": "Label waktu notifikasi"
+    },
+    "prayerSettingsTitle": {
+        "message": "Pengaturan Notifikasi Sholat",
+        "description": "Judul pengaturan notifikasi sholat"
+    },
+    "prayerSubuh": {
+        "message": "Shubuh",
+        "description": "Nama sholat subuh"
+    },
+    "prayerDzuhur": {
+        "message": "Dzuhur",
+        "description": "Nama sholat dzuhur"
+    },
+    "prayerAshar": {
+        "message": "Ashar",
+        "description": "Nama sholat ashar"
+    },
+    "prayerMaghrib": {
+        "message": "Maghrib",
+        "description": "Nama sholat maghrib"
+    },
+    "prayerIsya": {
+        "message": "Isya",
+        "description": "Nama sholat isya"
+    }
+}

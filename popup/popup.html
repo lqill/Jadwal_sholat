@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jadwal Sholat</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Jadwal Sholat</h1>
+      <div class="location-info">
+        <span id="location-display">Memuat...</span>
+      </div>
+    </div>
+    
+    <div class="prayer-times">
+      <div class="prayer-item" data-prayer="imsak">
+        <span class="prayer-name">Imsak</span>
+        <span class="prayer-time" id="imsak-time">--:--</span>
+      </div>
+      
+      <div class="prayer-item" data-prayer="subuh">
+        <span class="prayer-name">Shubuh</span>
+        <span class="prayer-time" id="subuh-time">--:--</span>
+      </div>
+      
+      <div class="prayer-item" data-prayer="terbit">
+        <span class="prayer-name">Terbit</span>
+        <span class="prayer-time" id="terbit-time">--:--</span>
+      </div>
+      
+      <div class="prayer-item" data-prayer="dhuha">
+        <span class="prayer-name">Dhuha</span>
+        <span class="prayer-time" id="dhuha-time">--:--</span>
+      </div>
+      
+      <div class="prayer-item" data-prayer="dzuhur">
+        <span class="prayer-name">Dzuhur</span>
+        <span class="prayer-time" id="dzuhur-time">--:--</span>
+      </div>
+      
+      <div class="prayer-item" data-prayer="ashar">
+        <span class="prayer-name">Ashar</span>
+        <span class="prayer-time" id="ashar-time">--:--</span>
+      </div>
+      
+      <div class="prayer-item" data-prayer="maghrib">
+        <span class="prayer-name">Maghrib</span>
+        <span class="prayer-time" id="maghrib-time">--:--</span>
+      </div>
+      
+      <div class="prayer-item" data-prayer="isya">
+        <span class="prayer-name">Isya</span>
+        <span class="prayer-time" id="isya-time">--:--</span>
+      </div>
+    </div>
+    
+    <div class="next-prayer">
+      <div class="next-label">Sholat Berikutnya:</div>
+      <div class="next-info">
+        <span class="next-name" id="next-prayer-name">-</span>
+        <span class="next-time" id="next-prayer-time">--:--</span>
+        <span class="countdown" id="countdown">-</span>
+      </div>
+    </div>
+    
+    <div class="controls">
+      <select id="city-select">
+        <option value="">Memuat kota...</option>
+      </select>
+      <button id="refresh-btn">Refresh</button>
+    </div>
+    
+    <div class="status" id="status-message"></div>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

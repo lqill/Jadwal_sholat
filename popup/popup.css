@@ -1,0 +1,221 @@
+/* popup.css - Minimal styling for clean interface */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  width: 350px;
+  height: 500px;
+  background: #f8f9fa;
+  color: #333;
+  font-size: 14px;
+}
+
+.container {
+  padding: 20px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.location-info {
+  font-size: 12px;
+  color: #666;
+  background: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #e1e5e9;
+}
+
+.prayer-times {
+  flex: 1;
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.prayer-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.prayer-item:last-child {
+  border-bottom: none;
+}
+
+.prayer-name {
+  font-weight: 500;
+  color: #444;
+}
+
+.prayer-time {
+  font-weight: 600;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.next-prayer {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.next-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.next-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.next-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.next-time {
+  font-size: 14px;
+  color: #444;
+}
+
+.countdown {
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+select, button {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: white;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+select:focus, button:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.status {
+  font-size: 12px;
+  text-align: center;
+  min-height: 20px;
+}
+
+.status.info {
+  color: #17a2b8;
+}
+
+.status.error {
+  color: #dc3545;
+}
+
+.status.success {
+  color: #28a745;
+}
+
+/* Upcoming notification styles */
+.upcoming-notification {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #fff3cd;
+  border: 1px solid #ffeaa7;
+  padding: 10px;
+  text-align: center;
+  z-index: 1000;
+  animation: slideDown 0.3s ease-in-out;
+}
+
+.notification-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.notification-icon {
+  font-size: 16px;
+}
+
+.notification-text {
+  font-weight: 500;
+  color: #856404;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 360px) {
+  body {
+    width: 320px;
+  }
+  
+  .prayer-item {
+    padding: 8px 0;
+  }
+  
+  .prayer-time {
+    font-size: 14px;
+  }
+}

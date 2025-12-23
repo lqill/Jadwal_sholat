@@ -1,0 +1,36 @@
+{
+  "manifest_version": 2,
+  "name": "__MSG_extensionName__",
+  "version": "1.0.0",
+  "description": "__MSG_extensionDescription__",
+  "icons": {
+    "16": "assets/icon16.png",
+    "48": "assets/icon48.png",
+    "128": "assets/icon128.png"
+  },
+  "default_locale": "id",
+  "permissions": [
+    "storage",
+    "notifications",
+    "alarms",
+    "https://api.myquran.com/"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "__MSG_popupTitle__"
+  },
+  "options_page": "options/options.html",
+  "content_security_policy": "script-src 'self' 'unsafe-eval' https://api.myquran.com/; object-src 'self'",
+  "applications": {
+    "gecko": {
+      "id": "jadwal-sholat@elqil.com",
+      "strict_min_version": "57.0"
+    }
+  }
+}
